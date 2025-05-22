@@ -8,7 +8,7 @@ const Home = () => {
   return (
     <>
       <Helmet>
-        <title>Home Page | Incubator</title>
+        <title>Home Page </title>
       </Helmet>
       <Banner />
       <section className="py-16 bg-white">

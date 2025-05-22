@@ -2,7 +2,7 @@ import React, { use } from "react";
 import { AuthContext } from "../provider/AuthProvider";
 
 const MyProfile = () => {
-  const { user, setUser, updateProfileInfo } = use(AuthContext);
+  const { user, setUser, updateProfileInfo , balance } = use(AuthContext);
 
   const handleUpdateProfile = (e) => {
     e.preventDefault();
@@ -53,6 +53,7 @@ const MyProfile = () => {
               placeholder="https://photo-url.com"
             />
           </div>
+          <h2>Your Current balance is : {balance} TK</h2>
           <button type="submit" className="btn btn-primary w-full">
             Update Profile
           </button>

@@ -12,7 +12,8 @@ import { Autoplay, Pagination, Navigation } from 'swiper/modules';
 
 const UserCard = ({ items = [] }) => {
   return (
-    <Swiper
+    <div className="w-11/12 mx-auto">
+      <Swiper
       spaceBetween={30}
       centeredSlides={true}
       autoplay={{
@@ -46,6 +47,7 @@ const UserCard = ({ items = [] }) => {
         </SwiperSlide>
       ))}
     </Swiper>
+    </div>
   );
 };
 

@@ -43,6 +43,7 @@ const router = createBrowserRouter([
             <Contact />
           </PrivateRoute>
         ),
+        loader: () => fetch("/billdetails.json").then((res) => res.json()),
       },
       {
         path: "/my-profile",

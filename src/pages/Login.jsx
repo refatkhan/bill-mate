@@ -21,7 +21,7 @@ const Login = () => {
   return (
     <>
       <Helmet>
-        <title>Login Page | Incubator</title>
+        <title>Login </title>
       </Helmet>
       <div className="min-h-screen flex flex-col items-center justify-center bg-gray-50 py-12 px-4">
         <div className="bg-white rounded-2xl shadow-2xl p-10 max-w-md w-full flex flex-col items-center">

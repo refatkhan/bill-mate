@@ -13,6 +13,7 @@ export const AuthContext = createContext(null);
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [balance, setBalance] = useState(10000);
 
   const signUpWithEmail = (email, password) => {
     setLoading(true);
@@ -54,6 +55,8 @@ const AuthProvider = ({ children }) => {
     setUser,
     loading,
     setLoading,
+    balance,
+    setBalance
   };
 
   return <AuthContext value={info}>{children}</AuthContext>;

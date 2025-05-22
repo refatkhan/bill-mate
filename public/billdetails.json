@@ -1,98 +1,110 @@
 [
   {
+    "id": 1,
     "provider": "NESCO",
     "serviceType": "electricity",
-    "amount": 1280.6,
+    "amount": 1280,
     "dueDate": "12 April, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/nesco.png"
   },
   {
+    "id": 2,
     "provider": "DESCO",
     "serviceType": "electricity",
-    "amount": 975.4,
+    "amount": 975,
     "dueDate": "05 May, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/desco.png"
   },
   {
+    "id": 3,
     "provider": "WASA",
     "serviceType": "water",
-    "amount": 320.0,
+    "amount": 320,
     "dueDate": "15 April, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/wasa.png"
   },
   {
+    "id": 4,
     "provider": "Banglalink",
     "serviceType": "mobile",
-    "amount": 850.75,
+    "amount": 850,
     "dueDate": "22 May, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/banglalink.png"
   },
   {
+    "id": 5,
     "provider": "Grameenphone",
     "serviceType": "mobile",
-    "amount": 765.9,
+    "amount": 765,
     "dueDate": "10 June, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/grameenphone.png"
   },
   {
+    "id": 6,
     "provider": "Titas Gas",
     "serviceType": "gas",
-    "amount": 1120.0,
+    "amount": 1120,
     "dueDate": "18 April, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/titas.png"
   },
   {
+    "id": 7,
     "provider": "BTCL",
     "serviceType": "landline",
-    "amount": 450.0,
+    "amount": 450,
     "dueDate": "08 May, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/btcl.png"
   },
   {
+    "id": 8,
     "provider": "SKS Gas",
     "serviceType": "gas",
-    "amount": 1390.5,
+    "amount": 1390,
     "dueDate": "30 April, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/sks.png"
   },
   {
+    "id": 9,
     "provider": "Akash DTH",
     "serviceType": "television",
-    "amount": 300.0,
+    "amount": 300,
     "dueDate": "25 May, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/akash.png"
   },
   {
+    "id": 10,
     "provider": "Carnival Internet",
     "serviceType": "internet",
-    "amount": 1250.0,
+    "amount": 1250,
     "dueDate": "12 May, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/carnival.png"
   },
   {
+    "id": 11,
     "provider": "City Corporation",
     "serviceType": "garbage",
-    "amount": 180.0,
+    "amount": 180,
     "dueDate": "05 April, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/citycorp.png"
   },
   {
+    "id": 12,
     "provider": "Link3",
     "serviceType": "internet",
-    "amount": 1000.0,
+    "amount": 1000,
     "dueDate": "01 June, 2025",
-    "buttonText": "See Details",
+    "buttonText": "Pay Bill",
     "logo": "/assets/logos/link3.png"
   }
 ]

@@ -1,9 +1,12 @@
 import { Link } from "react-router";
+import { AuthContext } from "../provider/AuthProvider";
+import { use } from "react";
 
 const Banner = () => {
+  const {user} = use(AuthContext)
   return (
     <div
-      className="hero min-h-screen relative"
+      className="hero min-h-screen relative "
       style={{
         backgroundImage: `url("/hero.png")`,
         backgroundSize: "cover",
@@ -20,7 +23,7 @@ const Banner = () => {
             Take control of your finances with ease. Our intuitive platform lets you securely manage bills, update profiles, and stay on top of due dates.
           </p>
           <div className="flex gap-4 justify-center">
-            <Link to='/login' className="btn btn-primary btn-lg hover:scale-105 transition-transform">
+            <Link to={user? "/contact": "/login"} className="btn btn-primary btn-lg hover:scale-105 transition-transform">
               Get Started
             </Link >
             <button className="btn btn-outline btn-lg text-white border-white hover:bg-white hover:text-black transition-all">
