@@ -17,12 +17,16 @@ const router = createBrowserRouter([
         path: "/",
         index: true,
         Component: Home,
-        loader: () => fetch("/users.json").then((res) => res.json()),
+        loader: () => fetch("/items.json").then((res) => res.json()),
       },
       {
         path: "/details/:id",
-        Component: DetailsPage,
-        loader: () => fetch("/users.json").then((res) => res.json()),
+        element: (
+          <PrivateRoute>
+            <DetailsPage />
+          </PrivateRoute>
+        ),
+        loader: () => fetch("/items.json").then((res) => res.json()),
       },
       {
         path: "/login",

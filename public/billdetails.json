@@ -1,0 +1,98 @@
+[
+  {
+    "provider": "NESCO",
+    "serviceType": "electricity",
+    "amount": 1280.6,
+    "dueDate": "12 April, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/nesco.png"
+  },
+  {
+    "provider": "DESCO",
+    "serviceType": "electricity",
+    "amount": 975.4,
+    "dueDate": "05 May, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/desco.png"
+  },
+  {
+    "provider": "WASA",
+    "serviceType": "water",
+    "amount": 320.0,
+    "dueDate": "15 April, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/wasa.png"
+  },
+  {
+    "provider": "Banglalink",
+    "serviceType": "mobile",
+    "amount": 850.75,
+    "dueDate": "22 May, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/banglalink.png"
+  },
+  {
+    "provider": "Grameenphone",
+    "serviceType": "mobile",
+    "amount": 765.9,
+    "dueDate": "10 June, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/grameenphone.png"
+  },
+  {
+    "provider": "Titas Gas",
+    "serviceType": "gas",
+    "amount": 1120.0,
+    "dueDate": "18 April, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/titas.png"
+  },
+  {
+    "provider": "BTCL",
+    "serviceType": "landline",
+    "amount": 450.0,
+    "dueDate": "08 May, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/btcl.png"
+  },
+  {
+    "provider": "SKS Gas",
+    "serviceType": "gas",
+    "amount": 1390.5,
+    "dueDate": "30 April, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/sks.png"
+  },
+  {
+    "provider": "Akash DTH",
+    "serviceType": "television",
+    "amount": 300.0,
+    "dueDate": "25 May, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/akash.png"
+  },
+  {
+    "provider": "Carnival Internet",
+    "serviceType": "internet",
+    "amount": 1250.0,
+    "dueDate": "12 May, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/carnival.png"
+  },
+  {
+    "provider": "City Corporation",
+    "serviceType": "garbage",
+    "amount": 180.0,
+    "dueDate": "05 April, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/citycorp.png"
+  },
+  {
+    "provider": "Link3",
+    "serviceType": "internet",
+    "amount": 1000.0,
+    "dueDate": "01 June, 2025",
+    "buttonText": "See Details",
+    "logo": "/assets/logos/link3.png"
+  }
+]

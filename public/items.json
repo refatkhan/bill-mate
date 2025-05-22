@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Electricity Bill",
+    "description": "Track and pay your monthly electricity usage with ease.",
+    "image": "https://i.ibb.co/DfkP4NT3/unnamed.png"
+  },
+  {
+    "id": 2,
+    "title": "Water Services",
+    "description": "Manage your WASA bill and avoid late fees effortlessly.",
+    "image": "https://i.ibb.co/Pvzg0xkn/wasa.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Gas Connection",
+    "description": "Stay updated with your Titas gas consumption and dues.",
+    "image": "https://i.ibb.co/M5SBkD3R/images-1.png"
+  },
+  {
+    "id": 4,
+    "title": "Internet Subscription",
+    "description": "Pay your monthly broadband or fiber net charges online.",
+    "image": "https://i.ibb.co/CKxbtKLM/btrc-logo.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Mobile Recharge",
+    "description": "Top up your phone balance or pay postpaid mobile bills.",
+    "image": "https://i.ibb.co/RkvrLRH5/product-1590939048.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Garbage Collection",
+    "description": "Keep your city clean by paying municipal waste fees on time.",
+    "image": "https://i.ibb.co/HTKCpqSv/original.jpg"
+  }
+]

@@ -1,9 +1,10 @@
 import React from "react";
 
 const Contact = () => {
+  
   return (
     <div className="min-h-screen flex flex-col items-center justify-center bg-white py-12 px-4">
-      <div className="bg-white rounded-xl shadow-lg p-8 max-w-lg w-full">
+      {/* <div className="bg-white rounded-xl shadow-lg p-8 max-w-lg w-full">
         <h2 className="text-3xl font-bold mb-6 text-center text-purple-700">
           Contact Us
         </h2>
@@ -47,7 +48,13 @@ const Contact = () => {
           <p className="font-medium text-gray-700">contact@daisyui.com</p>
           <p className="font-medium text-gray-700">+1 (555) 123-4567</p>
         </div>
-      </div>
+      </div> */}
+
+        <h2>Pay Bill</h2>
+        {
+
+        }
+
     </div>
   );
 };

@@ -5,7 +5,6 @@ import UserCard from "../components/UserCard";
 
 const Home = () => {
   const data = useLoaderData();
-  console.log(data);
   return (
     <>
       <Helmet>
@@ -17,11 +16,8 @@ const Home = () => {
           <h2 className="text-4xl font-bold text-center mb-10 text-purple-700">
             Featured Highlights
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {data.map((item) => (
-              <UserCard item={item}></UserCard>
-            ))}
-          </div>
+          {/* Pass the whole data array to UserCard */}
+          <UserCard items={data} />
         </div>
       </section>
     </>

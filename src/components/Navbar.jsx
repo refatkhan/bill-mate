@@ -42,11 +42,13 @@ const Navbar = () => {
               <Link to={"/contact"}>Contact</Link>
             </li>
             <li>
-              <Link to={"/my-profile"}>My Profile</Link>
+              {
+              user && <Link to={"/my-profile"}>Profile</Link>
+            }
             </li>
           </ul>
         </div>
-        <a className="btn btn-ghost text-xl">daisyUI</a>
+        <a className="btn btn-ghost text-xl"><img className="w-10" src="/card-payment-28.svg" alt="" />UtilityPay</a>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
@@ -57,7 +59,9 @@ const Navbar = () => {
             <Link to={"/contact"}>Contact</Link>
           </li>
           <li>
-            <Link to={"/my-profile"}>My Profile</Link>
+            {
+              user && <Link to={"/my-profile"}>Profile</Link>
+            }
           </li>
         </ul>
       </div>

@@ -21,9 +21,6 @@ const DetailsPage = () => {
         <h1 className="text-3xl font-bold text-purple-700 mb-2 text-center">
           {singleData.title}
         </h1>
-        <h2 className="text-lg text-gray-500 mb-4 text-center">
-          Top Developer
-        </h2>
         <p className="text-gray-700 text-center text-lg mb-6">
           {singleData.description}
         </p>
