@@ -1,5 +1,5 @@
 import { use } from "react";
-import { Link, useNavigate } from "react-router";
+import { Link, NavLink, useNavigate } from "react-router";
 import { AuthContext } from "../provider/AuthProvider";
 
 const Navbar = () => {
@@ -37,31 +37,31 @@ const Navbar = () => {
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
               <li>
-                <Link to={"/"}>Home</Link>
+                <NavLink to={"/"}>Home</NavLink>
               </li>
               <li>
-                <Link to={"/contact"}>Contact</Link>
+                <NavLink to={"/contact"}>Contact</NavLink>
               </li>
               <li>
                 {
-                  user && <Link to={"/my-profile"}>Profile</Link>
+                  user && <NavLink to={"/my-profile"}>Profile</NavLink>
                 }
               </li>
             </ul>
           </div>
-          <a className="btn btn-ghost text-xl"><img className="w-10" src="/card-payment-28.svg" alt="" />UtilityPay</a>
+          <Link to='/' className="btn btn-ghost text-xl"><img className="w-10" src="/card-payment-28.svg" alt="" />UtilityPay </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">
             <li>
-              <Link to={"/"}>Home</Link>
+              <NavLink to={"/"}>Home</NavLink>
             </li>
             <li>
-              <Link to={"/contact"}>Contact</Link>
+              <NavLink to={"/contact"}>Contact</NavLink>
             </li>
             <li>
               {
-                user && <Link to={"/my-profile"}>Profile</Link>
+                user && <NavLink to={"/my-profile"}>Profile</NavLink>
               }
             </li>
           </ul>
@@ -96,13 +96,13 @@ const Navbar = () => {
               </button>
             </div>
           ) : (
-            <div>
-              <Link to={"/login"} className="btn mr-6">
+            <div className="flex flex-col gap-3 md:flex-row ">
+              <NavLink to={"/login"} className="btn  py-3 px-5">
                 Login
-              </Link>
-              <Link to={"/register"} className="btn">
+              </NavLink>
+              <NavLink to={"/register"} className="btn p-3">
                 Register
-              </Link>
+              </NavLink>
             </div>
           )}
         </div>
