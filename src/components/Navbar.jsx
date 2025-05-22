@@ -76,10 +76,18 @@ const Navbar = () => {
                   className="btn btn-ghost btn-circle avatar"
                 >
                   <div className="w-10 rounded-full" title={user?.displayName}>
-                    <img
-                      alt="Tailwind CSS Navbar component"
-                      src={user?.photoURL}
-                    />
+                    {
+                      user.photoURL ? (
+                        <img
+                          alt="Tailwind CSS Navbar component"
+                          src={user?.photoURL}
+                        />
+                      ) : (
+                        <img
+                          alt="Tailwind CSS Navbar component"
+                          src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp" />
+                      )
+                    }
                   </div>
                 </div>
                 <ul
@@ -88,6 +96,7 @@ const Navbar = () => {
                 >
                   <li>
                     <a className="justify-between">{user?.displayName}</a>
+                    <Link to="/my-profile"> Profile </Link>
                   </li>
                 </ul>
               </div>

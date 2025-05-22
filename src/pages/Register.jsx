@@ -1,11 +1,12 @@
 import React, { use } from "react";
-import { Link } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../provider/AuthProvider";
 import { Helmet } from "react-helmet-async";
 
 const Register = () => {
   const { signUpWithEmail, updateProfileInfo } = use(AuthContext);
-
+  const location = useLocation();
+  const navigate = useNavigate();
   const handleRegister = (e) => {
     e.preventDefault();
     const name = e.target.name.value;
@@ -14,6 +15,10 @@ const Register = () => {
     const password = e.target.password.value;
 
     signUpWithEmail(email, password).then(() => updateProfileInfo(name, photo));
+    if (signUpWithEmail) {
+      alert("create succes")
+      navigate(location?.state || "/")
+    }
   };
   return (
     <>
@@ -50,6 +55,7 @@ const Register = () => {
                 name="name"
                 className="input input-bordered w-full"
                 placeholder="Your Name"
+                required
               />
             </div>
             <div>
@@ -61,6 +67,7 @@ const Register = () => {
                 name="email"
                 className="input input-bordered w-full"
                 placeholder="hello@example.com"
+                required
               />
             </div>
             <div>
@@ -72,6 +79,7 @@ const Register = () => {
                 name="password"
                 className="input input-bordered w-full"
                 placeholder="Password"
+                required
               />
             </div>
             <div>

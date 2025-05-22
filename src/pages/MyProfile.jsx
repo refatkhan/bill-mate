@@ -2,7 +2,7 @@ import React, { use } from "react";
 import { AuthContext } from "../provider/AuthProvider";
 
 const MyProfile = () => {
-  const { user, setUser, updateProfileInfo , balance } = use(AuthContext);
+  const { user, setUser, updateProfileInfo, balance } = use(AuthContext);
 
   const handleUpdateProfile = (e) => {
     e.preventDefault();
@@ -21,11 +21,20 @@ const MyProfile = () => {
           My Profile
         </h2>
         <div className="flex flex-col items-center mb-8">
-          <img
-            src={user.photoURL}
-            alt="User Profile"
-            className="w-24 h-24 rounded-full shadow mb-3 object-cover"
-          />
+          {
+            user.photoURL ? (
+              <img
+                className="w-20 h-20 rounded-full shadow mb-3 object-cover"
+                alt="Tailwind CSS Navbar component"
+                src={user?.photoURL}
+              />
+            ) : (
+              <img
+                className="w-20 h-20 rounded-full shadow mb-3 object-cover"
+                alt="Tailwind CSS Navbar component"
+                src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp" />
+            )
+          }
           <h3 className="text-xl font-semibold text-gray-800">
             {user.displayName}
           </h3>
