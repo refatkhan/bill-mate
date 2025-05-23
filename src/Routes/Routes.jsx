@@ -7,6 +7,7 @@ import Login from "../pages/Login";
 import MyProfile from "../pages/MyProfile";
 import Register from "../pages/Register";
 import PrivateRoute from "./PrivateRoute";
+import ForgetPass from "../pages/ForgetPass";
 
 const router = createBrowserRouter([
   {
@@ -53,6 +54,10 @@ const router = createBrowserRouter([
           </PrivateRoute>
         ),
       },
+      {
+        path:"/reset-email",
+        element:<ForgetPass></ForgetPass>,
+      }
     ],
   },
 ]);

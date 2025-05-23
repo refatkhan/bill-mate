@@ -1,6 +1,7 @@
 import {
   createUserWithEmailAndPassword,
   onAuthStateChanged,
+  sendPasswordResetEmail,
   signInWithEmailAndPassword,
   signOut,
   updateProfile,
@@ -24,7 +25,13 @@ const AuthProvider = ({ children }) => {
     setLoading(true);
     return signInWithEmailAndPassword(auth, email, password);
   };
-
+  const forgetPass = (email) => {
+    return sendPasswordResetEmail(auth, email).then(() => {
+      alert("Send")
+    }).catch((error) => {
+      console.log(error);
+    })
+  }
   const updateProfileInfo = (name, photo) => {
     return updateProfile(auth.currentUser, {
       displayName: name,
@@ -50,6 +57,7 @@ const AuthProvider = ({ children }) => {
     signUpWithEmail,
     signInWithEmail,
     updateProfileInfo,
+    forgetPass,
     logOut,
     user,
     setUser,

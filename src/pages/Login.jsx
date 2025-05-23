@@ -70,7 +70,9 @@ const Login = () => {
               Login
             </button>
           </form>
-          <div className="mt-6 text-sm text-gray-500">
+         <div>
+          <p>Forget Your Password ? <Link to="/reset-email">Click Here</Link></p>
+           <div className="mt-6 text-sm text-gray-500">
             Don't have an account?{" "}
             <Link
               to={"/register"}
@@ -79,6 +81,7 @@ const Login = () => {
               Register
             </Link>
           </div>
+         </div>
         </div>
       </div>
     </>
