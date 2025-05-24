@@ -1,16 +1,17 @@
 import {
-  createUserWithEmailAndPassword, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updateProfile,
+  createUserWithEmailAndPassword, GoogleAuthProvider, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile,
 } from "firebase/auth";
 import {
   getFromLocalStorage,
   setToLocalStorage,
 } from "../utils/localStorage";
-import { createContext, useEffect, useState } from "react";
+import { createContext, use, useEffect, useState } from "react";
 import auth from "../firebase/firebase.config";
 
 export const AuthContext = createContext(null);
 
 const AuthProvider = ({ children }) => {
+  const provider = new GoogleAuthProvider()
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
   const [balance, setBalance] = useState(() => {
@@ -19,11 +20,13 @@ const AuthProvider = ({ children }) => {
   useEffect(() => {
     setToLocalStorage("balance", balance);
   }, [balance]);
+  const signUpGoogle = () =>{
+    return signInWithPopup(auth,provider)
+  }
   const signUpWithEmail = (email, password) => {
     setLoading(true);
     return createUserWithEmailAndPassword(auth, email, password);
   };
-
   const signInWithEmail = (email, password) => {
     setLoading(true);
     return signInWithEmailAndPassword(auth, email, password);
@@ -57,6 +60,7 @@ const AuthProvider = ({ children }) => {
   }, []);
 
   const info = {
+    signUpGoogle,
     signUpWithEmail,
     signInWithEmail,
     updateProfileInfo,

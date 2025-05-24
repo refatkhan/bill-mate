@@ -2,11 +2,11 @@ import React, { use } from "react";
 import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../provider/AuthProvider";
 import { Helmet } from "react-helmet-async";
-
 const Register = () => {
-  const { signUpWithEmail, updateProfileInfo } = use(AuthContext);
+  const { signUpWithEmail, updateProfileInfo, signUpGoogle } = use(AuthContext);
   const location = useLocation();
   const navigate = useNavigate();
+
   const handleRegister = (e) => {
     e.preventDefault();
     const name = e.target.name.value;
@@ -20,6 +20,14 @@ const Register = () => {
       navigate(location?.state || "/")
     }
   };
+  const handleGoogleRegister = () => {
+    signUpGoogle().then(() => {
+      alert("create succes")
+      navigate(location?.state || "/")
+    }).catch(err => {
+      alert(err)
+    })
+  }
   return (
     <>
       <Helmet>
@@ -96,6 +104,7 @@ const Register = () => {
             <button type="submit" className="btn btn-primary w-full">
               Register
             </button>
+            <h3>Sign In with <button onClick={handleGoogleRegister}>Gogle</button></h3>
           </form>
           <p className="mt-6 text-sm text-gray-500">
             Already have an account?{" "}

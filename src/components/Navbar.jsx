@@ -105,11 +105,11 @@ const Navbar = () => {
               </button>
             </div>
           ) : (
-            <div className="flex flex-col gap-3 md:flex-row ">
-              <NavLink to={"/login"} className="btn  py-3 px-5">
+            <div className="flex gap-3 md:flex-row">
+              <NavLink to={"/login"} className="btn py-3 px-5">
                 Login
               </NavLink>
-              <NavLink to={"/register"} className="btn p-3">
+              <NavLink to={"/register"} className="btn p-3 hidden md:inline-block ">
                 Register
               </NavLink>
             </div>
