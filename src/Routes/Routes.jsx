@@ -9,6 +9,7 @@ import Register from "../pages/Register";
 import PrivateRoute from "./PrivateRoute";
 import ForgetPass from "../pages/ForgetPass";
 import NotFoundCard from "../components/NotFoundCard";
+import Bills from "../pages/Bills.jsx";
 
 const router = createBrowserRouter([
   {
@@ -58,6 +59,10 @@ const router = createBrowserRouter([
       {
         path: "/reset-email",
         element: <ForgetPass></ForgetPass>,
+      },
+      {
+        path:"/bills",
+        element:<Bills/>
       },
       {
         path: "*",

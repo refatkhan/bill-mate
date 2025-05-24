@@ -71,8 +71,8 @@ const Login = () => {
             </button>
           </form>
          <div>
-          <p>Forget Your Password ? <Link to="/reset-email">Click Here</Link></p>
-           <div className="mt-6 text-sm text-gray-500">
+          <p className="mt-6 text-sm text-gray-500">Forget Your Password ? <Link to="/reset-email" className="text-purple-700 font-semibold hover:underline">Click Here</Link></p>
+           <div className="mt-2 text-sm text-gray-500">
             Don't have an account?{" "}
             <Link
               to={"/register"}

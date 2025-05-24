@@ -8,7 +8,6 @@ const HomeLayout = () => {
     <div >
       <Navbar />
       <Outlet />
-      <CustomerReview/>
       <Footer/>
     </div>
   );

@@ -2,6 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { useLoaderData } from "react-router";
 import Banner from "../components/Banner";
 import UserCard from "../components/UserCard";
+import CustomerReview from "../components/CustomerReview";
 
 const Home = () => {
   const data = useLoaderData();
@@ -16,10 +17,11 @@ const Home = () => {
           <h2 className="text-4xl font-bold text-center mb-10 text-purple-700">
             Service We Provide
           </h2>
-          {/* Pass the whole data array to UserCard */}
+        
           <UserCard items={data} />
         </div>
       </section>
+      <CustomerReview/>
     </>
   );
 };

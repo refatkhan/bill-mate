@@ -49,7 +49,7 @@ const Navbar = () => {
               </li>
             </ul>
           </div>
-          <Link to='/' className="btn btn-ghost text-xl"><img className="w-10" src="/card-payment-28.svg" alt="" />UtilityPay </Link>
+          <Link to='/' className="btn btn-ghost text-xl"><img className="w-10" src="/card-payment-28.svg" alt="" /> BillMate </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">

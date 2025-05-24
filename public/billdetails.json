@@ -1,110 +1,90 @@
 [
   {
     "id": 1,
-    "provider": "NESCO",
-    "serviceType": "electricity",
-    "amount": 1280,
-    "dueDate": "12 April, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/nesco.png"
+    "bill_type": "electricity",
+    "icon": "https://i.ibb.co/SwDsZ6fy/Logo-of-NESCO-svg.png",
+    "organization": "NESCO",
+    "amount": 1384,
+    "due_date": "12 April, 2025"
   },
   {
     "id": 2,
-    "provider": "DESCO",
-    "serviceType": "electricity",
-    "amount": 975,
-    "dueDate": "05 May, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/desco.png"
+    "bill_type": "electricity",
+    "icon": "https://i.ibb.co/Dfb3LKBP/unnamed.png",
+    "organization": "DESCO",
+    "amount": 1054,
+    "due_date": "05 May, 2025"
   },
   {
     "id": 3,
-    "provider": "WASA",
-    "serviceType": "water",
-    "amount": 320,
-    "dueDate": "15 April, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/wasa.png"
+    "bill_type": "water",
+    "icon": "https://i.ibb.co/Dfb3LKBP/unnamed.png",
+    "organization": "WASA",
+    "amount": 346,
+    "due_date": "15 April, 2025"
   },
   {
     "id": 4,
-    "provider": "Banglalink",
-    "serviceType": "mobile",
-    "amount": 850,
-    "dueDate": "22 May, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/banglalink.png"
+    "bill_type": "internet",
+    "icon": "https://i.ibb.co/SDtGwb4m/unnamed-1.png",
+    "organization": "Banglalink",
+    "amount": 919,
+    "due_date": "22 May, 2025"
   },
   {
     "id": 5,
-    "provider": "Grameenphone",
-    "serviceType": "mobile",
-    "amount": 765,
-    "dueDate": "10 June, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/grameenphone.png"
+    "bill_type": "internet",
+    "icon": "https://i.ibb.co/hRNsvFKn/Grameenphone-Logo-GP-Logo-svg.png",
+    "organization": "Grameenphone",
+    "amount": 827,
+    "due_date": "10 June, 2025"
   },
   {
     "id": 6,
-    "provider": "Titas Gas",
-    "serviceType": "gas",
-    "amount": 1120,
-    "dueDate": "18 April, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/titas.png"
+    "bill_type": "gas",
+    "icon": "https://i.ibb.co/wGY5GB4/Titas-Gas-logo.png",
+    "organization": "Titas Gas",
+    "amount": 1211,
+    "due_date": "18 April, 2025"
   },
   {
     "id": 7,
-    "provider": "BTCL",
-    "serviceType": "landline",
-    "amount": 450,
-    "dueDate": "08 May, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/btcl.png"
-  },
-  {
-    "id": 8,
-    "provider": "SKS Gas",
-    "serviceType": "gas",
-    "amount": 1390,
-    "dueDate": "30 April, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/sks.png"
+    "bill_type": "internet",
+    "icon": "https://i.ibb.co/kgf8mq9v/images-1.png",
+    "organization": "BTCL",
+    "amount": 486,
+    "due_date": "08 May, 2025"
   },
   {
     "id": 9,
-    "provider": "Akash DTH",
-    "serviceType": "television",
-    "amount": 300,
-    "dueDate": "25 May, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/akash.png"
+    "bill_type": "television",
+    "icon": "https://i.ibb.co/ds5LWmF4/1721098281-40322689.png",
+    "organization": "Akash DTH",
+    "amount": 324,
+    "due_date": "25 May, 2025"
   },
   {
     "id": 10,
-    "provider": "Carnival Internet",
-    "serviceType": "internet",
-    "amount": 1250,
-    "dueDate": "12 May, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/carnival.png"
+    "bill_type": "internet",
+    "icon": "https://i.ibb.co/tTzyNQM6/7d44c965b743d91de5f45cfa03322b0f.jpg",
+    "organization": "Carnival Internet",
+    "amount": 1351,
+    "due_date": "12 May, 2025"
   },
   {
     "id": 11,
-    "provider": "City Corporation",
-    "serviceType": "garbage",
-    "amount": 180,
-    "dueDate": "05 April, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/citycorp.png"
+    "bill_type": "garbage",
+    "icon": "https://i.ibb.co/MxVFq2b4/Nagar-bhaban-dhaka-3.jpg",
+    "organization": "City Corporation",
+    "amount": 195,
+    "due_date": "05 April, 2025"
   },
   {
     "id": 12,
-    "provider": "Link3",
-    "serviceType": "internet",
-    "amount": 1000,
-    "dueDate": "01 June, 2025",
-    "buttonText": "Pay Bill",
-    "logo": "/assets/logos/link3.png"
+    "bill_type": "internet",
+    "icon": "https://i.ibb.co/sdTy6WKv/images-3.png",
+    "organization": "Link3",
+    "amount": 1080,
+    "due_date": "01 June, 2025"
   }
 ]

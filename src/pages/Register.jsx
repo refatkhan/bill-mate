@@ -2,6 +2,8 @@ import React, { use } from "react";
 import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../provider/AuthProvider";
 import { Helmet } from "react-helmet-async";
+import { FcGoogle } from "react-icons/fc";
+
 const Register = () => {
   const { signUpWithEmail, updateProfileInfo, signUpGoogle } = use(AuthContext);
   const location = useLocation();
@@ -82,12 +84,14 @@ const Register = () => {
               <label className="block text-sm font-medium text-gray-700 mb-1">
                 Password
               </label>
-              <input
+              <  input
                 type="password"
                 name="password"
                 className="input input-bordered w-full"
                 placeholder="Password"
                 required
+                pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                title="Must contain at least one number and one uppercase and lowercase letter, and at least 8 or more characters"
               />
             </div>
             <div>
@@ -104,7 +108,10 @@ const Register = () => {
             <button type="submit" className="btn btn-primary w-full">
               Register
             </button>
-            <h3>Sign In with <button onClick={handleGoogleRegister}>Gogle</button></h3>
+            <button onClick={handleGoogleRegister} className="flex cursor-pointer items-center mx-auto gap-2 px-4 py-2 bg-white text-black border border-gray-300 rounded-md">
+              <FcGoogle className="text-xl" />
+              <span>Sign up with Google</span>
+            </button>
           </form>
           <p className="mt-6 text-sm text-gray-500">
             Already have an account?{" "}

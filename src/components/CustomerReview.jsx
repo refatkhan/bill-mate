@@ -63,8 +63,6 @@ const CustomerReview = () => {
               </SwiperSlide>
             ))}
           </Swiper>
-
-          <p className="mt-8 text-sm text-gray-500">@reallygreatsite</p>
         </div>
       </section>
     </>
