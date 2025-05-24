@@ -3,12 +3,13 @@ import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../provider/AuthProvider";
 import { Helmet } from "react-helmet-async";
 import { FcGoogle } from "react-icons/fc";
+import { toast } from "react-toastify";
 
 const Register = () => {
   const { signUpWithEmail, updateProfileInfo, signUpGoogle } = use(AuthContext);
   const location = useLocation();
   const navigate = useNavigate();
-
+const notify = () => toast("Account Created Successfully")
   const handleRegister = (e) => {
     e.preventDefault();
     const name = e.target.name.value;
@@ -18,13 +19,13 @@ const Register = () => {
 
     signUpWithEmail(email, password).then(() => updateProfileInfo(name, photo));
     if (signUpWithEmail) {
-      alert("create succes")
+      notify()
       navigate(location?.state || "/")
     }
   };
   const handleGoogleRegister = () => {
     signUpGoogle().then(() => {
-      alert("create succes")
+      notify()
       navigate(location?.state || "/")
     }).catch(err => {
       alert(err)
@@ -33,7 +34,7 @@ const Register = () => {
   return (
     <>
       <Helmet>
-        <title>Register Page | Incubator</title>
+        <title>Register Page</title>
       </Helmet>
       <div className="min-h-screen flex flex-col items-center justify-center bg-gray-50 py-12 px-4">
         <div className="bg-white rounded-2xl shadow-2xl p-10 max-w-md w-full flex flex-col items-center">

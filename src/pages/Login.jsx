@@ -2,12 +2,13 @@ import React, { use } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../provider/AuthProvider";
+import { toast } from "react-toastify";
 
 const Login = () => {
   const { signInWithEmail } = use(AuthContext);
   const location = useLocation();
   const navigate = useNavigate();
-
+  const notify = () => toast("Log In Success")
   const handleLogin = (e) => {
     e.preventDefault();
     const email = e.target.email.value;
@@ -16,6 +17,7 @@ const Login = () => {
     signInWithEmail(email, password).then(() =>
       navigate(location?.state || "/")
     );
+    notify()
   };
 
   return (

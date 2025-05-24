@@ -2,13 +2,16 @@ import { use } from "react";
 import { Link, NavLink, useNavigate } from "react-router";
 import { AuthContext } from "../provider/AuthProvider";
 import { FiLogOut } from "react-icons/fi";
+import { toast } from "react-toastify";
 
 const Navbar = () => {
+  const notify = () => toast("Log Out Success")
   const { user, logOut, balance } = use(AuthContext);
   const navigate = useNavigate();
 
   const handleLogOut = () => {
     logOut().then(() => navigate("/"));
+    notify()
   };
 
   return (

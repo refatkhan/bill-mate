@@ -24,7 +24,7 @@ const PayBill = ({ item }) => {
           <p className='text-gray-500'>Due Amount: {item.amount}TK</p>
           <p className='text-red-600'>Last Date: {item.due_date}</p>
           <div className="card-actions justify-end">
-            <button className="btn btn-primary"><Link to={`/pay-now/${item.id}`}>Pay Bill</Link></button>
+            <button className="btn btn-primary cursor-pointer"><Link to={`/pay-now/${item.id}`}>Pay Bill</Link></button>
           </div>
         </div>
       </div>
