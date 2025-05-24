@@ -1,15 +1,19 @@
 import React, { use } from 'react';
 import { AuthContext } from '../provider/AuthProvider';
 import { Helmet } from 'react-helmet-async';
+import { toast } from 'react-toastify';
 const PayBill = ({ item }) => {
+    const notify = () => toast("Bill paid Success")
     const { balance, setBalance } = use(AuthContext)
     if (!item) return <div>No bill data available.</div>;
+   
     const handleBill = () => {
         if (balance < item.amount || balance === 0) {
             alert("Insufficient balance");
             return;
         }
         setBalance(prev => prev - item.amount);
+        notify()
     };
     return (
         <>

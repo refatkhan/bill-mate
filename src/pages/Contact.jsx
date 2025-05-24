@@ -22,6 +22,7 @@ const Contact = () => {
         <div className="col-span-3">
           <h3 className="text-center">Balance & History</h3>
           <h6>Balance: {balance}</h6>
+          
         </div>
       </div>
     </div>
