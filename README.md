@@ -60,12 +60,15 @@ src/
 ## 🔧 Getting Started
 
 1. **Clone the repository**
-  
-2. **Install dependencies**
-  npm install
 
+2. **Install dependencies**
+
+```npm install
+
+```
 
 3. **Configure Firebase**
+
    - Create a Firebase project at [Firebase Console](https://console.firebase.google.com/)
    - Enable Email/Password authentication
    - Replace the Firebase configuration in `firebase.config.js`

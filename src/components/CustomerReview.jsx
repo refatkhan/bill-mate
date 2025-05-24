@@ -18,9 +18,6 @@ const CustomerReview = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Review</title>
-      </Helmet>
       <section className="bg-[#fffcef] py-12">
         <div className="max-w-6xl mx-auto px-6 text-center">
           <div className="relative text-center mb-16">
