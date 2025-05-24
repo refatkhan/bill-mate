@@ -29,7 +29,7 @@ const UserCard = ({ items = [] }) => {
     >
       {(Array.isArray(items) ? items : []).map((item) => (
         <SwiperSlide key={item.id}>
-          <Link
+          <div
             to={`/details/${item.id}`}
             className="group bg-white rounded-xl shadow-lg p-8 flex flex-col items-center hover:scale-105 hover:shadow-2xl transition-transform border border-gray-100 cursor-pointer"
           >
@@ -41,9 +41,8 @@ const UserCard = ({ items = [] }) => {
             <h3 className="text-xl font-semibold mb-1 text-purple-800 group-hover:text-purple-600 transition-colors">
               {item.title}
             </h3>
-  
             <p className="text-gray-600 text-center text-sm">{item.description}</p>
-          </Link>
+          </div>
         </SwiperSlide>
       ))}
     </Swiper>

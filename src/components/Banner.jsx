@@ -23,7 +23,7 @@ const Banner = () => {
             Take control of your finances with ease. Our intuitive platform lets you securely manage bills, update profiles, and stay on top of due dates.
           </p>
           <div className="flex gap-4 justify-center">
-            <Link to={user? "/pay-bill": "/login"} className="btn btn-primary btn-lg hover:scale-105 transition-transform">
+            <Link to={user? "/pay-bill": "/login"} className="btn btn-lg btn-secondary text-white hover:bg-white hover:text-secondary hover:border-0 shadow-md transition duration-300">
               Get Started
             </Link >
             {/* <button className="btn btn-outline btn-lg text-white border-white hover:bg-white hover:text-black transition-all">

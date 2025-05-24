@@ -1,5 +1,5 @@
 import {
-  createUserWithEmailAndPassword, GoogleAuthProvider, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile,
+  createUserWithEmailAndPassword, getAuth, GoogleAuthProvider, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile,
 } from "firebase/auth";
 import {
   getFromLocalStorage,
@@ -14,14 +14,19 @@ const AuthProvider = ({ children }) => {
   const provider = new GoogleAuthProvider()
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
+  const userId = getAuth().currentUser?.uid;
+  console.log(userId);
   const [balance, setBalance] = useState(() => {
-    return getFromLocalStorage("balance", 10000);
+    return getFromLocalStorage(`balance_${userId}`, 10000);
   });
   useEffect(() => {
-    setToLocalStorage("balance", balance);
-  }, [balance]);
-  const signUpGoogle = () =>{
-    return signInWithPopup(auth,provider)
+    if (userId) {
+      setToLocalStorage(`balance_${userId}`, balance);
+    }
+  }, [balance, userId]);
+
+  const signUpGoogle = () => {
+    return signInWithPopup(auth, provider)
   }
   const signUpWithEmail = (email, password) => {
     setLoading(true);

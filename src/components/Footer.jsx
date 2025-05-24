@@ -1,10 +1,12 @@
+import { Link } from "react-router";
+
 const Footer = () => {
   return (
     <div className="bg-base-200 p-10">
          <footer className=" w-11/12 mx-auto footer footer-horizontal footer-center text-base-content rounded ">
       <nav className="grid grid-flow-col gap-4">
-        <a className="link link-hover">About us</a>
-        <a className="link link-hover">Contact</a>
+        <Link to="/about" className="link link-hover">About us</ Link>
+        <Link to="/contact-us" className="link link-hover">Contact</Link>
       </nav>
       <nav>
         <div className="grid grid-flow-col gap-4 items-center">

@@ -1,9 +1,10 @@
 import { use } from "react";
 import { Link, NavLink, useNavigate } from "react-router";
 import { AuthContext } from "../provider/AuthProvider";
+import { FiLogOut } from "react-icons/fi";
 
 const Navbar = () => {
-  const { user, logOut } = use(AuthContext);
+  const { user, logOut, balance } = use(AuthContext);
   const navigate = useNavigate();
 
   const handleLogOut = () => {
@@ -11,7 +12,7 @@ const Navbar = () => {
   };
 
   return (
-    <div className="bg-base-100 shadow-sm">
+    <div className="bg-base-300 shadow-sm">
       <div className="navbar  w-11/12 mx-auto">
         <div className="navbar-start">
           <div className="dropdown">
@@ -54,10 +55,12 @@ const Navbar = () => {
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">
             <li>
-              <NavLink to={"/"}>Home</NavLink>
+              <NavLink to={"/"}  >Home</NavLink>
             </li>
             <li>
-              <NavLink to={"/pay-bill"}>Pay Bill</NavLink>
+              <NavLink to={"/pay-bill"}>
+             
+              Pay Bill</NavLink>
             </li>
             <li>
               {
@@ -95,21 +98,24 @@ const Navbar = () => {
                   className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
                 >
                   <li>
-                    <a className="justify-between">{user?.displayName}</a>
+                    <p className="justify-between">Welcome{" "} ! {user?.displayName} </p>
                     <Link to="/my-profile"> Profile </Link>
+                    <p>Current Balance: {balance} BDT</p>
+                    <Link onClick={handleLogOut}> <FiLogOut /> Log Out 
+                    </Link>
                   </li>
                 </ul>
               </div>
-              <button onClick={handleLogOut} className="btn">
+              <button onClick={handleLogOut} className="btn bg-[#4F46E5] text-white hover:bg-indigo-700 shadow-md transition duration-300">
                 Logout
               </button>
             </div>
           ) : (
             <div className="flex gap-3 md:flex-row">
-              <NavLink to={"/login"} className="btn py-3 px-5">
+              <NavLink to={"/login"} className="btn py-3 px-5 bg-[#4F46E5] text-white hover:bg-indigo-700 shadow-md transition duration-300">
                 Login
               </NavLink>
-              <NavLink to={"/register"} className="btn p-3 hidden md:inline-block ">
+              <NavLink to={"/register"} className="btn p-3 hidden md:inline-block bg-[#4F46E5] text-white hover:bg-indigo-700 shadow-md transition duration-300 ">
                 Register
               </NavLink>
             </div>

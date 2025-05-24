@@ -10,6 +10,8 @@ import PrivateRoute from "./PrivateRoute";
 import ForgetPass from "../pages/ForgetPass";
 import NotFoundCard from "../components/NotFoundCard";
 import BillDetails from "../pages/BillDetails.jsx";
+import AboutUs from "../pages/AboutUs.jsx";
+import ContactUs from "../pages/ContactUs.jsx";
 
 const router = createBrowserRouter([
   {
@@ -61,7 +63,7 @@ const router = createBrowserRouter([
         path: "/my-profile",
         element: (
           <PrivateRoute>
-            <MyProfile key="profile" />
+            <MyProfile />
           </PrivateRoute>
         ),
       },
@@ -72,7 +74,15 @@ const router = createBrowserRouter([
       {
         path: "*",
         element: <NotFoundCard />
-      }
+      },
+      {
+        path:"/about",
+        Component: AboutUs
+      },
+      {
+        path:"/contact-us",
+        Component: ContactUs
+      },
     ],
   },
 ]);
