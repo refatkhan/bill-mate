@@ -9,7 +9,7 @@ const Home = () => {
   return (
     <>
       <Helmet>
-        <title>Home</title>
+        <title> Home </title>
       </Helmet>
       <Banner />
       <section className="py-16 bg-white">

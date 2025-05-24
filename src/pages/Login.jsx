@@ -5,19 +5,26 @@ import { AuthContext } from "../provider/AuthProvider";
 import { toast } from "react-toastify";
 
 const Login = () => {
-  const { signInWithEmail } = use(AuthContext);
+  const { signInWithEmail, user } = use(AuthContext);
   const location = useLocation();
   const navigate = useNavigate();
   const notify = () => toast("Log In Success")
+  const notify2 = () => toast("Wrong Credentials")
   const handleLogin = (e) => {
     e.preventDefault();
     const email = e.target.email.value;
     const password = e.target.password.value;
 
-    signInWithEmail(email, password).then(() =>
-      navigate(location?.state || "/")
-    );
-    notify()
+    signInWithEmail(email, password)
+      .then(() =>
+      {
+        notify();
+        navigate(location?.state || "/") 
+      })
+      .catch(()=>{
+        notify2()
+      })
+   
   };
 
   return (
@@ -72,18 +79,18 @@ const Login = () => {
               Login
             </button>
           </form>
-         <div>
-          <p className="mt-6 text-sm text-gray-500">Forget Your Password ? <Link to="/reset-email" className="text-purple-700 font-semibold hover:underline">Click Here</Link></p>
-           <div className="mt-2 text-sm text-gray-500">
-            Don't have an account?{" "}
-            <Link
-              to={"/register"}
-              className="text-purple-700 font-semibold hover:underline"
-            >
-              Register
-            </Link>
+          <div>
+            <p className="mt-6 text-sm text-gray-500">Forget Your Password ? <Link to="/reset-email" className="text-purple-700 font-semibold hover:underline">Click Here</Link></p>
+            <div className="mt-2 text-sm text-gray-500">
+              Don't have an account?{" "}
+              <Link
+                to={"/register"}
+                className="text-purple-700 font-semibold hover:underline"
+              >
+                Register
+              </Link>
+            </div>
           </div>
-         </div>
         </div>
       </div>
     </>

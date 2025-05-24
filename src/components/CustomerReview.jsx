@@ -24,7 +24,7 @@ const CustomerReview = () => {
       <section className="bg-[#fffcef] py-12">
         <div className="max-w-6xl mx-auto px-6 text-center">
           <div className="relative text-center mb-16">
-            <span className=" text-lg italic font-medium bg-white rounded-full shadow-md px-7 py-4 ">
+            <span className=" text-lg italic font-medium rounded-full shadow-md px-7 py-4 text-yellow-500">
               Customer
             </span>
             <h2 className=" mt-4 text-5xl md:text-6xl font-extrabold text-yellow-500 tracking-tight">FEEDBACK</h2>
@@ -56,8 +56,9 @@ const CustomerReview = () => {
                     />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold mb-4">{item.name}</h3>
-                    <p className="italic ">{item.feedback}</p>
+                    <h3 className="text-xl font-bold mb-4 text-amber-700">{item.name}</h3>
+
+                    <p className="italic text-secondary">{item.feedback}</p>
                   </div>
                 </div>
               </SwiperSlide>
