@@ -9,7 +9,7 @@ import Register from "../pages/Register";
 import PrivateRoute from "./PrivateRoute";
 import ForgetPass from "../pages/ForgetPass";
 import NotFoundCard from "../components/NotFoundCard";
-import Bills from "../pages/Bills.jsx";
+import BillDetails from "../pages/BillDetails.jsx";
 
 const router = createBrowserRouter([
   {
@@ -49,6 +49,15 @@ const router = createBrowserRouter([
         loader: () => fetch("/billdetails.json").then((res) => res.json()),
       },
       {
+        path: "/pay-now/:id",
+        element: (
+          <PrivateRoute>
+            <BillDetails key="Pay-Now" />
+          </PrivateRoute>
+        ),
+        loader: () => fetch("/billdetails.json").then((res) => res.json()),
+      },
+      {
         path: "/my-profile",
         element: (
           <PrivateRoute>
@@ -59,10 +68,6 @@ const router = createBrowserRouter([
       {
         path: "/reset-email",
         element: <ForgetPass></ForgetPass>,
-      },
-      {
-        path:"/bills",
-        element:<Bills/>
       },
       {
         path: "*",
