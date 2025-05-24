@@ -1,11 +1,10 @@
 import {
-  createUserWithEmailAndPassword,
-  onAuthStateChanged,
-  sendPasswordResetEmail,
-  signInWithEmailAndPassword,
-  signOut,
-  updateProfile,
+  createUserWithEmailAndPassword, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updateProfile,
 } from "firebase/auth";
+import {
+  getFromLocalStorage,
+  setToLocalStorage,
+} from "../utils/localStorage";
 import { createContext, useEffect, useState } from "react";
 import auth from "../firebase/firebase.config";
 
@@ -14,8 +13,12 @@ export const AuthContext = createContext(null);
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [balance, setBalance] = useState(10000);
-
+  const [balance, setBalance] = useState(() => {
+    return getFromLocalStorage("balance", 10000);
+  });
+  useEffect(() => {
+    setToLocalStorage("balance", balance);
+  }, [balance]);
   const signUpWithEmail = (email, password) => {
     setLoading(true);
     return createUserWithEmailAndPassword(auth, email, password);

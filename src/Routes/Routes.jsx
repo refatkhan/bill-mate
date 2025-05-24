@@ -8,16 +8,17 @@ import MyProfile from "../pages/MyProfile";
 import Register from "../pages/Register";
 import PrivateRoute from "./PrivateRoute";
 import ForgetPass from "../pages/ForgetPass";
+import NotFoundCard from "../components/NotFoundCard";
 
 const router = createBrowserRouter([
   {
     path: "/",
-    Component: HomeLayout,
+    element: <HomeLayout />,
     children: [
       {
         path: "/",
         index: true,
-        Component: Home,
+        element: <Home />,
         loader: () => fetch("/items.json").then((res) => res.json()),
       },
       {
@@ -31,14 +32,14 @@ const router = createBrowserRouter([
       },
       {
         path: "/login",
-        Component: Login,
+        element: <Login />,
       },
       {
         path: "/register",
-        Component: Register,
+        element: <Register></Register>,
       },
       {
-        path: "/contact",
+        path: "/pay-bill",
         element: (
           <PrivateRoute>
             <Contact />
@@ -50,13 +51,17 @@ const router = createBrowserRouter([
         path: "/my-profile",
         element: (
           <PrivateRoute>
-            <MyProfile />
+            <MyProfile key="profile" />
           </PrivateRoute>
         ),
       },
       {
-        path:"/reset-email",
-        element:<ForgetPass></ForgetPass>,
+        path: "/reset-email",
+        element: <ForgetPass></ForgetPass>,
+      },
+      {
+        path: "*",
+        element: <NotFoundCard />
       }
     ],
   },

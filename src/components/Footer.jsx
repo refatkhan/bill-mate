@@ -1,6 +1,7 @@
 const Footer = () => {
   return (
-    <footer className=" w-11/12 mx-auto footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
+    <div className="bg-base-200 p-10">
+         <footer className=" w-11/12 mx-auto footer footer-horizontal footer-center text-base-content rounded ">
       <nav className="grid grid-flow-col gap-4">
         <a className="link link-hover">About us</a>
         <a className="link link-hover">Contact</a>
@@ -30,6 +31,7 @@ const Footer = () => {
         </p>
       </aside>
     </footer>
+    </div>
   );
 };
 export default Footer;

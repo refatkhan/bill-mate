@@ -8,13 +8,13 @@ const Home = () => {
   return (
     <>
       <Helmet>
-        <title>Home Page </title>
+        <title>Home</title>
       </Helmet>
       <Banner />
       <section className="py-16 bg-white">
         <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-4xl font-bold text-center mb-10 text-purple-700">
-            Featured Highlights
+            Service We Provide
           </h2>
           {/* Pass the whole data array to UserCard */}
           <UserCard items={data} />
